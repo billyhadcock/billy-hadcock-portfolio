@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+            <title>Arrakis Map</title>
+
+        <!--custom stylesheet-->
+        <link rel="stylesheet" href="css/style.css">
+        <!--external stylesheets-->
+        <link rel="stylesheet" href="lib/scrollmap.css">
+
+    </head>
+
+    <body>
+        <div class="content">
+             <!--title block, background image is title image-->
+            <div class="row" style="background-image:url(assets/title.jpg); background-size:cover;">
+                <div class="center title">
+                    <!--title text-->
+                    <h1>Arrakis</h1>
+                    <!--subtitle or author-->
+                    <p class="author">Billy Hadcock</p>
+                </div>
+            </div>
+            <!--text content block-->
+            <div class="row">
+                <div class="center">
+                    <p>This explainer describes a web map that reimagines Earth as Arrakis, the desert planet from Frank Herbert's <i>Dune</i>. The style draws on Denis Villeneuve's film posters, Dorothy de Fontaine's map of Arrakis from the 1965 novel, and the lettering on the original book covers.</p>
+                    <p>Why <i>Dune</i>? The book has always been a favorite of mine, and then when the movies began to be announced and released, I was incredibly hooked. I found the cinematography and visual effects especially striking
+                        Thus, a map. The maps of books such as Lord of the Rings and others like Red Rising have always fascinated me. It is one of the very few visual ways an author can tell you what they are imagining, without words.
+                        This map however, is not of Dune itself, but the design of it. I have tried to enunciate aspects of Arrakis, the plain sand colors, lack of water visuals, the outer space view itself was a fascinating add that I learned about.
+                        I tried to limit earthly political boundaries, I changed the zoom revealing of certain features and colors, often trying to flip in between colors at different zoom levels in order to replicate a sort of fog.
+                        I hope you enjoy the map!
+                    </p>
+                </div>
+            </div>
+            <!--side by side text and image-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/board.jpg">
+                </div>
+                <div class="right">
+                    <p class="vert-center">The posters set the main color palette: glowing orange against near-black. De Fontaine's map gave the thin ink linework, dot-and-dash borders, and a graticule! The font mixes the film's wide, thin logo lettering with the swirly, loopy capitals of the 1960s book covers.</p>
+                </div>
+            </div>
+                                    <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/spec1.jpg">
+                </div>
+                <div class="right">
+                    <img class="fit" src="assets/spec2.jpg">
+                </div>
+            </div>
+            <!--side by side text and image-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/form.jpg">
+                </div>
+                <div class="right">
+                    <p class="vert-center"><b>Form.</b> Lines are thin and hard-edged. Roads have no outlines: a dark line for expressways, sienna-ish for main roads, and a faint cream grid for streets, each fading in at its own zoom level. At street level, buildings appear only as outlines, like a drafted plan, same as the Doorthy map</p>
+                </div>
+            </div>
+            <!--side by side text and image-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/color.jpg">
+                </div>
+                <div class="right">
+                    <p class="vert-center"><b>Color.</b> Land is Dune orange, vegetation is a deeper amber, and towns are pale peach. Water is nearly black at every scale, so coastlines glow like the orange-on-black of the Part One poster. There is no green anywhere, or blue, or really anything besides sandy brown.</p>
+                </div>
+            </div>
+            <!--side by side text and image-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/type.jpg">
+                </div>
+                <div class="right">
+                    <p class="vert-center"><b>Type.</b> Two typefaces carry every label. Dune Rise, based on the film logo, is used for continents, countries, and deserts. DAVeau, an Art Nouveau face like the old book covers, is used for everything else. Deserts get bigger labels than states, because on Arrakis nature matters more than politics. I tried to eliminate many political borders in favor of natural, but struggled with that.</p>
+                </div>
+            </div>
+            <!--side by side text and image-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/texture.jpg">
+                </div>
+                <div class="right">
+                    <p class="vert-center"><b>Texture.</b> Shaded relief with warm sienna shadows turns mountain ranges into dune fields looking things. A fine sand grain pattern covers vegetated land. Zoomed all the way out, the globe floats in dark space with an orange glow, like spice!</p>
+                </div>
+            </div>
+
+            <!--background images with text scrolling over them (sidecar)-->
+            <div class="scroll-container">
+                <!--background images-->
+                <div class="background-item">
+                    <img src="assets/background1.jpg" data-slide="1" class="fill">
+                    <img src="assets/background2.jpg" data-slide="2" class="fill hidden">
+                    <img src="assets/background3.jpg" data-slide="3" class="fill hidden">
+                    <img src="assets/background4.jpg" data-slide="4" class="fill hidden">
+                </div>
+                <!--foreground text blocks-->
+                <div class="foreground-item">
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">The Sahara is the closest thing on Earth to Arrakis. The relief shows the ridges of a sand sea and the cliffs of the plateau.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">In SLC Utah the mountain ranges read as dune ridges (not snowy peaks) and the desert's name is bigger than the city's.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">Southern California brings desert, mountains, and coast together, with the dark Pacific making the coastline glow more.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">Finally, Madison, Wisconsin, sits between dark lakes, with neighborhood names in capitals and thin ink roads across the isthmus. The linework is intentionally a bit messy, as most dune maps would not deal with cities such as this, and so they prioritize different things.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="center-wide">
+                    <!-- Slideshow container -->
+                    <div class="slideshow-container">
+                        <!--slideshow content goes here-->
+                        <div class="slide">
+                            <img src="assets/slide1.jpg">
+                            <p class="caption">A zoomed-out view of the whole planet. An important view in Sci-Fi</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slide2.jpg">
+                            <p class="caption">A regional view of California.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slide3.jpg">
+                            <p class="caption">City view of Madison's lakes.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slide4.jpg">
+                            <p class="caption">A street view around Camp Randall, Madison, near my home.</p>
+                        </div>
+                        <!-- Next and previous buttons -->
+                        <a class="prev">&#10094;</a>
+                        <a class="next">&#10095;</a>
+
+                        <!-- The dots/circles -->
+                        <div class="slideshow-dots">
+                            <span class="dot" id="1"></span>
+                            <span class="dot" id="2"></span>
+                            <span class="dot" id="3"></span>
+                            <span class="dot" id="4"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="center-wide">
+                    <iframe class="fit" src="https://api.mapbox.com/styles/v1/billyhadcock/cmwns63f3000701qv6ly3bxcy.html?title=false&access_token=pk.eyJ1IjoiYmlsbHloYWRjb2NrIiwiYSI6ImNtMWllenZ4YjAzNG0ya24zdWI4Zjk1YjQifQ.YvYG0G571-in2BXgLRE6Pw&zoomwheel=true&fresh=true#1.78/0/0"></iframe>
+                </div>
+            </div>
+
+            <!--credits-->
+            <div class="row no-margin">
+                <div class="center">
+                    <div class="credits">
+                        <p><b>Credits:</b></p>
+                        <p>Map created with Mapbox Studio</p>
+                        <p>Data from OpenStreetMap and Mapbox Terrain-DEM</p>
+                        <p>Fonts: Dune Rise by Fontswan and DAVeau via FontSpace</p>
+                        <p>Inspiration: <i>Dune</i> film posters, Dorothy de Fontaine's map of Arrakis, and John Schoenherr's sandworm painting</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!--external scripts-->
+        <script type="text/javascript" src="lib/scrollmap.js"></script>
+    </body>
+</html>

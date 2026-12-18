@@ -1,0 +1,27 @@
+@font-face{
+    font-family: 'Dune Rise';
+    src: url(../assets/fonts/Dune_Rise.ttf);
+}
+
+@font-face{
+    font-family: 'DAVeau';
+    src: url(../assets/fonts/DAVeau-Light.otf);
+}
+
+body{
+    font-family: 'DAVeau', serif;
+    background-color: #F8EBD6;
+}
+
+h1{
+    font-family: 'Dune Rise', sans-serif;
+    color: white;
+}
+
+.author{
+    color: white;
+}
+
+iframe{
+    height:800px;
+}
